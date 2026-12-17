@@ -1,11 +1,16 @@
-
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/SajivJess/SajivJess/main/assets/neon-banner-orbits.svg" width="100%" alt="Sajiv Jess — Applied AI Engineer"/>
+<img src="https://raw.githubusercontent.com/SajivJess/SajivJess/main/assets/neon-banner-orbits.svg" width="100%" alt="Sajiv Jess — Backend & AI Engineering Partner"/>
 
 <br/>
 
-<a href="https://sajivjess.dev">
+<a href="https://studio.sajivjess.dev/">
+  <img src="https://img.shields.io/badge/Engineering_Studio-111318?style=for-the-badge&logo=fastapi&logoColor=D5B46B" alt="Engineering Studio"/>
+</a>
+<a href="https://studio.sajivjess.dev/agency-partnerships/">
+  <img src="https://img.shields.io/badge/Agency_Partnerships-B68D2C?style=for-the-badge" alt="Agency Partnerships"/>
+</a>
+<a href="https://sajivjess.dev/">
   <img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/>
 </a>
 <a href="https://www.linkedin.com/in/sajivjess">
@@ -20,7 +25,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&width=750&lines=Applied+AI+%26+Machine+Learning;Computer+Vision+%7C+Edge+AI+%7C+RAG;Backend+Systems+%26+Intelligent+Automation" alt="Animated engineering specialties"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&width=780&lines=Backend+%26+AI+Engineering+Partner;Computer+Vision+%7C+Edge+AI+%7C+RAG;Backend+Systems+%26+Intelligent+Automation" alt="Animated engineering specialties"/>
 
 </div>
 
@@ -28,16 +33,16 @@
 
 ## 👨‍💻 &nbsp; About Me
 
-I'm a final-year **B.Tech Artificial Intelligence & Machine Learning student at Rajalakshmi Engineering College (2023–2027)** and a **Smart India Hackathon 2024 National Winner**.
+I'm **Sajiv Jess**, an independent **Backend & AI Engineering Partner** based in India, partnering remotely with **software agencies, SaaS startups, and businesses** across the US, UK, UAE, India, and worldwide.
 
-I build AI-powered systems that connect models, software, and real-world operations. I'm especially interested in applied machine learning, computer vision, edge computing, and the engineering required to move prototypes into practical deployment.
+I build production-ready systems connecting Python backends, AI integrations, computer vision, and workflow automation cleanly from scope to handover:
 
-- 🚦 &nbsp; Building **KAAVAL AI**, a traffic-intelligence initiative developed with the Kanyakumari District Police.
-- 🚘 &nbsp; Exploring **machine-learning approaches to Adaptive Cruise Control** at Mahindra Research.
-- 🚑 &nbsp; Led development of **Victim Locator 360**, an SIH-winning disaster-response system.
-- 🧠 &nbsp; Interested in local LLMs, retrieval-augmented generation, and intelligent automation.
+- 🚦 &nbsp; Led **KAAVAL AI**, an edge-AI traffic monitoring & ANPR platform launched with the Kanyakumari District Police (Jun 2026).
+- ⚙️ &nbsp; Built 15+ FastAPI & PostgreSQL REST APIs during my Full Stack internship at **Firstsource Solutions**, alongside ADAS research at **Mahindra VES**.
+- 🚑 &nbsp; Team Lead for **VictimLocator-360**, **Smart India Hackathon 2024 National Winner** (Hardware Edition).
+- 🧠 &nbsp; Building local/offline RAG pipelines (`Qdrant`, `FAISS`, `llama.cpp`), OCR extraction, and NDA-ready white-label backend capacity ([studio.sajivjess.dev](https://studio.sajivjess.dev/)).
 
-> **My focus:** Engineering AI systems that work beyond the demo.
+> **My focus:** Engineering AI & backend systems that work beyond the demo.
 
 ---
 
@@ -50,14 +55,48 @@ I build AI-powered systems that connect models, software, and real-world operati
 </td>
 <td>
 
-**Mahindra & Mahindra Ltd. — Research**
+**Mahindra & Mahindra Ltd. — Vehicle Engineering Solutions (VES)**
 
-`ADAS Engineering Intern`
+`ADAS Research Intern` · *Sep 2026 – Present*
 
-Exploring neural-network-based approaches for Adaptive Cruise Control and learning how machine learning fits into real automotive systems.
+Supporting computer vision and ADAS research workflows within Vehicle Engineering Solutions.
 
 <img src="https://img.shields.io/badge/Automotive_AI-00D9FF?style=flat-square&labelColor=111827" alt="Automotive AI"/>
-<img src="https://img.shields.io/badge/Machine_Learning-00D9FF?style=flat-square&labelColor=111827" alt="Machine Learning"/>
+<img src="https://img.shields.io/badge/Computer_Vision-00D9FF?style=flat-square&labelColor=111827" alt="Computer Vision"/>
+
+</td>
+</tr>
+<tr>
+<td width="64">
+<img src="https://img.shields.io/badge/FSL-0EA5E9?style=for-the-badge" alt="Firstsource"/>
+</td>
+<td>
+
+**Firstsource Solutions Ltd.**
+
+`Full Stack Developer Intern` · *Dec 2025 – Jun 2026*
+
+Engineered and tested 15+ production FastAPI and PostgreSQL REST APIs supporting enterprise pricing and deal-desk workflows.
+
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&labelColor=111827" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&labelColor=111827" alt="PostgreSQL"/>
+
+</td>
+</tr>
+<tr>
+<td width="64">
+<img src="https://img.shields.io/badge/KL-7C3AED?style=for-the-badge" alt="Kenesis Labs"/>
+</td>
+<td>
+
+**Kenesis Labs Pvt. Ltd.**
+
+`IoT & Hardware Development Intern` · *Feb – Mar 2025*
+
+Built connected embedded-hardware and sensor telemetry prototypes across real-time communication pipelines.
+
+<img src="https://img.shields.io/badge/IoT-0891B2?style=flat-square&labelColor=111827" alt="IoT"/>
+<img src="https://img.shields.io/badge/Edge_Systems-7C3AED?style=flat-square&labelColor=111827" alt="Edge Systems"/>
 
 </td>
 </tr>
@@ -75,11 +114,11 @@ Exploring neural-network-based approaches for Adaptive Cruise Control and learni
 
 <strong>AI-powered traffic intelligence</strong>
 
-An applied AI initiative for public safety, developed in collaboration with the Kanyakumari District Police.
+Project Lead for an edge-AI traffic monitoring and ANPR system launched in June 2026 with the Kanyakumari District Police.
 
 - Computer vision for traffic monitoring
 - Automatic Number Plate Recognition
-- Traffic-violation detection
+- Helmet-violation detection
 - Edge-oriented deployment
 
 <img src="https://img.shields.io/badge/Computer_Vision-7C3AED?style=flat-square" alt="Computer Vision"/>
@@ -87,16 +126,16 @@ An applied AI initiative for public safety, developed in collaboration with the 
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/sajivjess"><strong>↗ PROJECT UPDATES</strong></a>
+<a href="https://studio.sajivjess.dev/work/kaaval-ai.html"><strong>↗ CASE STUDY</strong></a> · <a href="https://kaaval-ai.com"><strong>↗ LIVE SITE</strong></a>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🚑 Victim Locator 360</h3>
+<h3>🚑 VictimLocator-360</h3>
 
 <strong>SIH 2024 National Winner</strong>
 
-An AI-powered disaster-response system designed to help locate victims in collapsed structures.
+Team Lead for an AI-powered disaster-response system designed to locate survivors in collapsed structures.
 
 - Drone and rover integration
 - AI-based victim detection
@@ -109,30 +148,31 @@ An AI-powered disaster-response system designed to help locate victims in collap
 
 <br/><br/>
 
-<a href="https://github.com/SajivJess/Victim-Locator-360"><strong>↗ VIEW SOURCE</strong></a>
+<a href="https://github.com/SajivJess/Victim-Locator-360"><strong>↗ VIEW SOURCE</strong></a> · <a href="https://studio.sajivjess.dev/work/victim-locator.html"><strong>↗ CASE STUDY</strong></a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🎬 Reporzo</h3>
+<h3>🏢 NPSH Developers</h3>
 
-<strong>AI news-to-video automation</strong>
+<strong>Production real-estate web platform</strong>
 
-An automated pipeline that turns news into short-form video content.
+Live commercial real-estate application built with a modern React frontend, FastAPI backend, and MongoDB database.
 
-- News processing and summarization
-- AI-generated scripts and voiceovers
-- Automated video rendering
+- React 19 responsive frontend
+- FastAPI REST endpoints
+- MongoDB data &amp; enquiry workflows
+- Live production deployment
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg"/>
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
 
 <br/><br/>
 
-<a href="https://github.com/SajivJess/NPSH-Developers"><strong>↗ VIEW SOURCE</strong></a>
+<a href="https://github.com/SajivJess/NPSH-Developers"><strong>↗ VIEW SOURCE</strong></a> · <a href="https://studio.sajivjess.dev/work/npsh-developers.html"><strong>↗ CASE STUDY</strong></a>
 
 </td>
 <td width="50%" valign="top">
@@ -141,7 +181,7 @@ An automated pipeline that turns news into short-form video content.
 
 <strong>Local document intelligence</strong>
 
-A document question-answering system designed around local retrieval and language-model inference.
+A document question-answering system built around local vector retrieval and offline LLM inference.
 
 - Semantic document search
 - Qdrant and FAISS vector search
@@ -154,7 +194,7 @@ A document question-answering system designed around local retrieval and languag
 
 <br/><br/>
 
-<a href="https://github.com/SajivJess/RAG-CHATBOT"><strong>↗ VIEW SOURCE</strong></a>
+<a href="https://github.com/SajivJess/RAG-CHATBOT"><strong>↗ VIEW SOURCE</strong></a> · <a href="https://studio.sajivjess.dev/work/offline-rag.html"><strong>↗ CASE STUDY</strong></a>
 
 </td>
 </tr>
@@ -162,6 +202,9 @@ A document question-answering system designed around local retrieval and languag
 
 <div align="center">
 
+<a href="https://studio.sajivjess.dev/#projects">
+  <img src="https://img.shields.io/badge/CASE_STUDIES_&_SOLUTIONS-111318?style=for-the-badge" alt="Case Studies and Solutions"/>
+</a>
 <a href="https://github.com/SajivJess?tab=repositories">
   <img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-00D9FF?style=for-the-badge&logo=github&logoColor=black" alt="Explore all projects"/>
 </a>
@@ -219,25 +262,25 @@ A document question-answering system designed around local retrieval and languag
 
 <br/><strong>National Winner</strong>
 
-<br/><sub>Hardware Edition</sub>
+<br/><sub>Hardware Edition · Team Lead</sub>
 
 </td>
 <td align="center" width="33%">
 
 <img src="https://img.shields.io/badge/🏅-IndustryAI-7c3aed?style=for-the-badge" alt="IndustryAI"/>
 
-<br/><strong>Top 10</strong>
+<br/><strong>Top 15 / 500+</strong>
 
 <br/><sub>IIT Madras Finale</sub>
 
 </td>
 <td align="center" width="33%">
 
-<img src="https://img.shields.io/badge/🎖️-PALS-0891b2?style=for-the-badge" alt="PALS"/>
+<img src="https://img.shields.io/badge/🎖️-PALS_innoWAH-0891b2?style=for-the-badge" alt="PALS"/>
 
-<br/><strong>Cluster Pre-Finalist</strong>
+<br/><strong>Top 15 / 1,000+</strong>
 
-<br/><sub>innoWAH 2024–25</sub>
+<br/><sub>National Track · 2024–25</sub>
 
 </td>
 </tr>
@@ -270,12 +313,18 @@ A document question-answering system designed around local retrieval and languag
 
 <div align="center">
 
-**Interested in Applied AI, ML systems, computer vision, or engineering challenges with real-world impact?**
+**Interested in Applied AI, Backend/FastAPI systems, workflow automation, or engineering partnerships?**
 
 Let's connect and build something meaningful.
 
 <br/>
 
+<a href="https://studio.sajivjess.dev/">
+  <img src="https://img.shields.io/badge/Studio-Hire_&_Services-111318?style=for-the-badge" alt="Studio Services"/>
+</a>
+<a href="https://studio.sajivjess.dev/agency-partnerships/">
+  <img src="https://img.shields.io/badge/Agencies-Partnerships-B68D2C?style=for-the-badge" alt="Agency Partnerships"/>
+</a>
 <a href="https://sajivjess.dev">
   <img src="https://img.shields.io/badge/Website-Visit_Portfolio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/>
 </a>
