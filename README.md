@@ -301,10 +301,6 @@ A document question-answering system built around local vector retrieval and off
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SajivJess&layout=compact&theme=tokyonight&hide_border=true" alt="Top programming languages"/>
 </a>
 
-<br/>
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=SajivJess&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
 </div>
 
 ---
